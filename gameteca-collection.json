@@ -1,0 +1,285 @@
+{
+	"info": {
+		"name": "Gameteca - Microsserviços",
+		"description": "Coleção completa com CRUD para a atividade prática de microsserviços.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Catálogo Service (Porta 3001)",
+			"item": [
+				{
+					"name": "Listar todos os jogos",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3001/jogos"
+					}
+				},
+				{
+					"name": "Buscar jogo por ID",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3001/jogos/1"
+					}
+				},
+				{
+					"name": "Cadastrar novo jogo",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"titulo\": \"Spider-Man\",\n  \"plataforma\": \"PS5\",\n  \"genero\": \"Ação\"\n}"
+						},
+						"url": "http://localhost:3001/jogos"
+					}
+				},
+				{
+					"name": "Atualizar jogo",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"titulo\": \"The Last of Us Part II Remastered\",\n  \"plataforma\": \"PS5\"\n}"
+						},
+						"url": "http://localhost:3001/jogos/1"
+					}
+				},
+				{
+					"name": "Deletar jogo",
+					"request": {
+						"method": "DELETE",
+						"url": "http://localhost:3001/jogos/2"
+					}
+				}
+			]
+		},
+		{
+			"name": "2. Usuários Service (Porta 3002)",
+			"item": [
+				{
+					"name": "Listar todos os usuários",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3002/usuarios"
+					}
+				},
+				{
+					"name": "Buscar usuário por ID",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3002/usuarios/1"
+					}
+				},
+				{
+					"name": "Cadastrar novo usuário",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nome\": \"Professor Avaliador\",\n  \"email\": \"professor@teste.com\"\n}"
+						},
+						"url": "http://localhost:3002/usuarios"
+					}
+				},
+				{
+					"name": "Atualizar usuário",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nome\": \"Higor Atualizado\",\n  \"email\": \"higor.novo@email.com\"\n}"
+						},
+						"url": "http://localhost:3002/usuarios/1"
+					}
+				},
+				{
+					"name": "Deletar usuário",
+					"request": {
+						"method": "DELETE",
+						"url": "http://localhost:3002/usuarios/2"
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Biblioteca Service (Porta 3000)",
+			"item": [
+				{
+					"name": "Vincular Jogo ao Usuário",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"usuarioId\": 1,\n  \"jogoId\": 4\n}"
+						},
+						"url": "http://localhost:3000/biblioteca"
+					}
+				},
+				{
+					"name": "Buscar Biblioteca (Agregada)",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3000/biblioteca/1"
+					}
+				}
+			]
+		}
+	]
+}{
+	"info": {
+		"name": "Gameteca - Microsserviços",
+		"description": "Coleção completa com CRUD para a atividade prática de microsserviços.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "1. Catálogo Service (Porta 3001)",
+			"item": [
+				{
+					"name": "Listar todos os jogos",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3001/jogos"
+					}
+				},
+				{
+					"name": "Buscar jogo por ID",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3001/jogos/1"
+					}
+				},
+				{
+					"name": "Cadastrar novo jogo",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"titulo\": \"Spider-Man\",\n  \"plataforma\": \"PS5\",\n  \"genero\": \"Ação\"\n}"
+						},
+						"url": "http://localhost:3001/jogos"
+					}
+				},
+				{
+					"name": "Atualizar jogo",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"titulo\": \"The Last of Us Part II Remastered\",\n  \"plataforma\": \"PS5\"\n}"
+						},
+						"url": "http://localhost:3001/jogos/1"
+					}
+				},
+				{
+					"name": "Deletar jogo",
+					"request": {
+						"method": "DELETE",
+						"url": "http://localhost:3001/jogos/2"
+					}
+				}
+			]
+		},
+		{
+			"name": "2. Usuários Service (Porta 3002)",
+			"item": [
+				{
+					"name": "Listar todos os usuários",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3002/usuarios"
+					}
+				},
+				{
+					"name": "Buscar usuário por ID",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3002/usuarios/1"
+					}
+				},
+				{
+					"name": "Cadastrar novo usuário",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nome\": \"Professor Avaliador\",\n  \"email\": \"professor@teste.com\"\n}"
+						},
+						"url": "http://localhost:3002/usuarios"
+					}
+				},
+				{
+					"name": "Atualizar usuário",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"nome\": \"Higor Atualizado\",\n  \"email\": \"higor.novo@email.com\"\n}"
+						},
+						"url": "http://localhost:3002/usuarios/1"
+					}
+				},
+				{
+					"name": "Deletar usuário",
+					"request": {
+						"method": "DELETE",
+						"url": "http://localhost:3002/usuarios/2"
+					}
+				}
+			]
+		},
+		{
+			"name": "3. Biblioteca Service (Porta 3000)",
+			"item": [
+				{
+					"name": "Vincular Jogo ao Usuário",
+					"request": {
+						"method": "POST",
+						"header": [
+							{ "key": "Content-Type", "value": "application/json" }
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"usuarioId\": 1,\n  \"jogoId\": 4\n}"
+						},
+						"url": "http://localhost:3000/biblioteca"
+					}
+				},
+				{
+					"name": "Buscar Biblioteca (Agregada)",
+					"request": {
+						"method": "GET",
+						"url": "http://localhost:3000/biblioteca/1"
+					}
+				}
+			]
+		}
+	]
+}
